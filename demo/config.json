@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "output_filename": "output/thesis.docx"
+  },
+  "cover_info": {
+    "project_topic": "",
+    "student_name": "",
+    "advisor": "",
+    "department": "",
+    "major": "",
+    "class_name": "",
+    "completion_date": ""
+  },
+  "abstract": {
+    "body": ""
+  },
+  "sections": [],
+  "references": [],
+  "acknowledgments": ""
+}
